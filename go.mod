@@ -8,12 +8,12 @@ godebug default=go1.27
 
 require (
 	github.com/google/go-cmp v0.7.0
-	k8s.io/api v0.0.0
-	k8s.io/apimachinery v0.0.0
-	k8s.io/client-go v0.0.0
-	k8s.io/component-base v0.0.0
-	k8s.io/component-helpers v0.0.0
-	k8s.io/dynamic-resource-allocation v0.0.0
+	k8s.io/api v0.0.0-20261209033920-04e22f629f1d
+	k8s.io/apimachinery v0.0.0-20261209032303-7745b5fdebc7
+	k8s.io/client-go v0.0.0-20261208233105-ef7034e7657b
+	k8s.io/component-base v0.0.0-20261209043822-a170e7f6de0c
+	k8s.io/component-helpers v0.0.0-20261209044605-1863d6b885b5
+	k8s.io/dynamic-resource-allocation v0.0.0-20261209083715-ecc8750c16a3
 	k8s.io/klog/v2 v2.140.0
 	sigs.k8s.io/yaml v1.6.0
 )
@@ -50,17 +50,4 @@ require (
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 // indirect
 	sigs.k8s.io/randfill v1.0.0 // indirect
 	sigs.k8s.io/structured-merge-diff/v7 v7.0.1 // indirect
-)
-
-replace (
-	k8s.io/api => ../api
-	k8s.io/apimachinery => ../apimachinery
-	k8s.io/apiserver => ../apiserver
-	k8s.io/client-go => ../client-go
-	k8s.io/component-base => ../component-base
-	k8s.io/component-helpers => ../component-helpers
-	k8s.io/dynamic-resource-allocation => ../dynamic-resource-allocation
-	k8s.io/ktesting => ../ktesting
-	k8s.io/kubelet => ../kubelet
-	k8s.io/streaming => ../streaming
 )
