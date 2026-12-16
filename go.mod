@@ -9,10 +9,10 @@ godebug default=go1.27
 require (
 	github.com/google/go-cmp v0.7.0
 	k8s.io/api v0.0.0-20261216214330-6083cde4d8b9
-	k8s.io/apimachinery v0.0.0-20261216213845-79e0e1c7dde8
+	k8s.io/apimachinery v0.0.0-20261217013822-74a8e709ce06
 	k8s.io/client-go v0.0.0-20261216214936-1282b685441d
-	k8s.io/component-base v0.0.0-20261216220527-abf72a6738a3
-	k8s.io/component-helpers v0.0.0-20261216220754-9eed41f11761
+	k8s.io/component-base v0.0.0-20261216220529-87e4c359048f
+	k8s.io/component-helpers v0.0.0-20261217020547-5c722a1534e5
 	k8s.io/dynamic-resource-allocation v0.0.0-20261216232343-2834f1127011
 	k8s.io/klog/v2 v2.140.0
 	sigs.k8s.io/yaml v1.6.0
